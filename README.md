@@ -1,6 +1,5 @@
 # 🛡️ Mini SOC Lab – Wazuh SIEM
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Wazuh-4.14.11-blue?style=for-the-badge](https://img.shields.io/badge/Wazuh-4.14.11-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Ubuntu-24.04-orange?style=for-the-badge&logo=ubuntu](https://img.shields.io/badge/Ubuntu-24.04-orange?style=for-the-badge\&logo=ubuntu)" />   \<img src="[https://img.shields.io/badge/Python-3.x-yellow?style=for-the-badge&logo=python](https://img.shields.io/badge/Python-3.x-yellow?style=for-the-badge\&logo=python)" />   \<img src="[https://img.shields.io/badge/Telegram-Integration-blue?style=for-the-badge&logo=telegram](https://img.shields.io/badge/Telegram-Integration-blue?style=for-the-badge\&logo=telegram)" /> \</p>
 
 ## 📌 Project Overview
 
