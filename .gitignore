@@ -1,0 +1,22 @@
+# Credentials and secrets
+.env
+.env.*
+telegram_credentials
+*password*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Wazuh installation credentials
+wazuh-install-files.tar
+wazuh-install-files/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
