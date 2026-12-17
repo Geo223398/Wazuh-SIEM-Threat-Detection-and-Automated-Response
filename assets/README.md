@@ -6,9 +6,9 @@ This directory contains visual resources used in the Wazuh Mini SOC project docu
 
 | File | Description |
 |---|---|
-| `architecture.png` | SIEM architecture diagram |
-| `data-flow.png` | Security event and alert flow |
-| `workflow.png` | Detection and response workflow |
+| architecture.png | SIEM architecture diagram |
+| data-flow.png | Security event and alert flow |
+| workflow.png | Detection and response workflow |
 
 ## 🏗️ Architecture Diagram
 
