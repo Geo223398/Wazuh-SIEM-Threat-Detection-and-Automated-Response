@@ -33,15 +33,6 @@ Main components:
 5. Selected alerts are forwarded to Telegram.
 6. Configured Active Response rules can execute firewall actions.
 
-## 🖼️ Adding Project Images
-
-Upload your architecture diagrams and other project-related images into this directory.
-
-Recommended image formats:
-
-- PNG
-- JPG
-- SVG
 
 ## 🎥 Demonstration Video
 
