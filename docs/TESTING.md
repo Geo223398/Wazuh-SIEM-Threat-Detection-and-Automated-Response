@@ -186,25 +186,3 @@ Complete this table after performing the tests in your lab.
 | Telegram direct test | Message delivered | Update after test |
 | Wazuh Telegram alert | Alert delivered | Update after test |
 | Active Response | Temporary block executed | Update after test |
-
-## 9. Testing Evidence
-
-Add screenshots to the repository's `screenshots/` folder.
-
-Recommended evidence:
-
-1. Wazuh service status.
-2. Active endpoint list.
-3. SSH authentication event.
-4. Telegram test notification.
-5. Wazuh-generated Telegram alert.
-6. Active Response execution.
-7. Firewall blocking evidence.
-
-## 10. Conclusion
-
-The testing process validates the main capabilities of the Mini SOC environment.
-
-The project demonstrates centralized security monitoring, endpoint event collection, alert notification through Telegram and automated firewall response using Wazuh Active Response.
-
-Testing results should be documented with actual screenshots and logs from the lab.
